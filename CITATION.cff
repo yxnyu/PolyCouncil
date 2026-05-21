@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use PolyCouncil in your research, please cite it as below."
+title: "PolyCouncil: Multi-LLM council pipeline for non-traditional fluorescent polymer mechanism reasoning"
+abstract: >-
+  PolyCouncil is a Python toolkit for mechanism analysis of non-traditional
+  fluorescent polymers. It combines XGBoost feature-importance ranking with
+  substructure mapping, literature retrieval (RAG), and a multi-LLM council
+  review pipeline to analyse quantum yield (QY), excitation wavelength (λex),
+  and emission wavelength (λem).
+type: software
+authors:
+  - family-names: Xu
+    given-names: Yuzhi
+    affiliation: New York University
+    email: yx2892@nyu.edu
+version: 0.1.0
+date-released: 2026-05-17
+license: MIT
+url: "https://github.com/yxnyu/polycouncil"
+repository-code: "https://github.com/yxnyu/polycouncil"
+keywords:
+  - LLM
+  - multi-agent council
+  - polymer photoluminescence
+  - mechanism reasoning
+  - XGBoost
+  - RAG
+  - through-space charge transfer
+  - TSCT

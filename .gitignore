@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime outputs (large)
+outputs/council_runs/iter_*/
+outputs/council_runs/api_demo_*/
+outputs/council_runs/*.json
+outputs/council_runs/*.md
+outputs/council_runs/*.pdf
+outputs/experiments/
+outputs/figures/
+data/importance/*_importance_report.txt
+data/importance/*_mapped.txt
+
+# Local config / secrets
+.env
+.env.*
+settings.json
+*.api_key
+
+# Additional secret-file safety
+*.pem
+*.key
+credentials.json

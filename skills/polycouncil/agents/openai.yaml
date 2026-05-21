@@ -1,0 +1,4 @@
+interface:
+  display_name: "PolyCouncil"
+  short_description: "Reason about polymer photoluminescence"
+  default_prompt: "Use $polycouncil to analyze a polymer photoluminescence mechanism."
